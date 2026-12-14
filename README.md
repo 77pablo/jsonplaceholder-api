@@ -23,6 +23,23 @@ py main.py
 
 También se puede instalar directamente con `py -m pip install requests prettytable`.
 
+## Ejecutar en VS Code
+
+1. **Abrir la carpeta:** `Archivo > Abrir carpeta…` y elegir `jsonplaceholder-api` (la carpeta que contiene `main.py`).
+2. **Elegir el intérprete de Python:** `Ctrl+Shift+P` > `Python: Select Interpreter` > la versión 3.12 (o superior).
+3. **Instalar dependencias:** `Terminal > Ejecutar tarea…` > `1. Instalar dependencias`.
+4. **Ejecutar la API (menú):**
+   - Opción A: `Ctrl+F5` o `Ejecutar y depurar` > `API: ejecutar menú (main.py)`.
+   - Opción B: `Terminal > Ejecutar tarea…` > `2. Ejecutar API (menú)`.
+   Las preguntas del menú aparecen en la terminal integrada, abajo.
+5. **Pruebas unitarias:**
+   - Panel `Testing` (icono de matraz): las pruebas aparecen agrupadas por clase; `Ejecutar todo` o una por una.
+   - O `Terminal > Ejecutar tarea…` > `3. Pruebas unitarias`.
+   - O `Ejecutar y depurar` > `Pruebas unitarias`.
+6. **Verificar contra la API real (requiere Internet):** `Ejecutar y depurar` > `Verificar API real`, o la tarea `4. Verificar API real`.
+
+Para depurar, pon un punto de quiebre en cualquier línea y usa `Ejecutar y depurar`.
+
 ## Uso del menú
 
 El menú principal muestra los grupos:
