@@ -28,12 +28,11 @@ Verificación: 14-dic-2026, Windows 11, PowerShell, Python 3.12.10, requests 2.3
 | Conectar cada grupo desde el menú principal | `MODULOS` en `menu_api.py` | `test_muestra_y_selecciona_los_seis_grupos` | Completo | — |
 | Exportar funciones en `negocio/__init__.py` y `presentación/__init__.py` | `negocio/__init__.py` exporta los módulos; `presentación/__init__.py` solo documenta | Importación en el menú y las pruebas | Completo | — |
 | Probar GET, POST, PUT y DELETE con entradas inválidas y códigos HTTP | Pruebas unitarias y verificación en vivo | `py -m unittest discover -s tests` → 52 OK; `py -m tests.verificar_en_vivo` → 32 de 32 | Completo | — |
-| Repositorio nuevo en GitHub con el proyecto en la raíz | Carpeta local `Proyectos\jsonplaceholder-api` con `git init` | Pendiente de creación remota | Pendiente | Crear el repositorio en GitHub y confirmar nombre y visibilidad |
-| URL del repositorio, rama disponible y acceso del docente | — | — | Pendiente | Pegar la URL en la evaluación; el docente debe tener acceso |
-| Workflow de GitHub Actions | `.github/workflows/tests.yml` | Pendiente de ejecución en el repositorio remoto | Pendiente | Confirmar tras el push |
+| Repositorio nuevo en GitHub con el proyecto en la raíz | https://github.com/77pablo/jsonplaceholder-api (público), proyecto en la raíz | `gh repo view` y rama `main` publicada | Completo | — |
+| URL del repositorio, rama disponible y acceso del docente | URL pública `https://github.com/77pablo/jsonplaceholder-api`, rama `main` | Repositorio público: el docente puede abrirlo sin invitación | Completo | Pegar la URL en la evaluación |
+| Workflow de GitHub Actions | `.github/workflows/tests.yml` | Run del commit `e6cfbd0`: completed / success | Completo | — |
 
 ## Pendientes y decisiones
 
-1. **Repositorio:** el documento pide un repositorio nuevo. El proyecto no está en el repositorio de Viajes Aventura. Falta crear el remoto y decidir si es público o privado. Si es privado, hay que invitar al docente.
-2. **Viajes Aventura:** la carpeta `jsonplaceholder-api/` dentro de ese repositorio sigue con la versión anterior. No se borra sin confirmación.
-3. **`null` en campos de texto:** se rechaza. Confirmar si el docente lo quiere aceptar.
+1. **Viajes Aventura:** la carpeta `jsonplaceholder-api/` dentro de ese repositorio sigue con la versión anterior. No se borra sin confirmación.
+2. **`null` en campos de texto:** se rechaza. Confirmar si el docente lo quiere aceptar.
